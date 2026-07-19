@@ -1,0 +1,42 @@
+body{
+    background: url(cool-grey-1diju9czhgaqkqd3.jpg)center center /cover;
+}
+.btn-hover-custom:hover {
+    background-color: #000000;  
+    border-color: #000000;      
+    color: white;
+}
+
+.tab-pane {
+    display: none;
+}
+
+.tab-pane.show {
+    display: block;
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+    
+}
+
+
+.tab-pane.fade {
+    opacity: 0;
+}
+
+
+.btn-outline-secondary, .btn-secondary {
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-outline-secondary:hover, .btn-secondary:hover {
+    background-color: #000000;  
+    color: white;
+    border-color: #000000;      
+}
+
+
+.btn-hover-custom {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+   

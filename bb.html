@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>SIGN NINJA</title>
+    <link rel="stylesheet" href="bb.css">
+</head>
+<body>
+
+  <div class="ninja">
+    
+    <nav class="navbar navbar-expand-lg navbar-light bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand text-white" href="index.html"><h1>LHAWTTA EVERYWHERE.</h1></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                </ul>
+                <div class="d-flex ms-3">
+                    <button class="btn btn-outline-secondary btn-hover-custom" id="loginBtn" onclick="showLogin()">Sign In</button>
+                    <button class="btn btn-secondary ms-2 btn-hover-custom" id="registerBtn" onclick="showRegister()">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+            
+                <div class="tab-content" id="myTabContent">
+                    
+                    <div class="tab-pane show" id="loginForm" role="tabpanel">
+                        <div class="text-center mb-4">
+                            <span>DON'T HAVE AN ACCOUNT? <a href="#" onclick="showRegister()">SIGN UP</a></span>
+                            <h2>LHAWTA SHOP</h2>
+                        </div>
+                        <form>
+                            <div class="mb-3">
+                                <label for="username" class="form-label">USERNAME OR EMAIL</label>
+                                <input type="text" class="form-control" id="username" placeholder="Enter your username or email">
+                            </div>
+                            <div class="mb-3">
+                                <label for="password" class="form-label">PASSWORD</label>
+                                <input type="password" class="form-control" id="password" placeholder="Enter your password">
+                            </div>
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input" id="login-check">
+                                <label class="form-check-label" for="login-check">REMEMBER ME</label>
+                            </div>
+                            <button type="submit" class="btn btn-secondary w-100">SIGN IN</button>
+                        </form>
+                        <div class="d-flex justify-content-between mt-3">
+                            <a href="#">FORGOT PASSWORD?</a>
+                            <a href="#">TERMS & CONDITIONS</a>
+                        </div>
+                    </div>
+
+                  
+                    
+                    <div class="tab-pane fade" id="registerForm" role="tabpanel">
+                        <div class="text-center mb-4">
+                            <span>HAVE AN ACCOUNT? <a href="#" onclick="showLogin()">Login</a></span>
+                            <h3>SIGN UP</h3>
+                        </div>
+                        <form>
+                            <div class="mb-3">
+                                <label for="firstname" class="form-label">FIRST NAME</label>
+                                <input type="text" class="form-control" id="firstname" placeholder="Enter your first name">
+                            </div>
+                            <div class="mb-3">
+                                <label for="lastname" class="form-label">LAST NAME</label>
+                                <input type="text" class="form-control" id="lastname" placeholder="Enter your last name">
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">EMAIL</label>
+                                <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                            </div>
+                            <div class="mb-3">
+                                <label for="password" class="form-label">PASSWORD</label>
+                                <input type="password" class="form-control" id="password" placeholder="Enter your password">
+                            </div>
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input" id="register-check">
+                                <label class="form-check-label" for="register-check">REMEMBER ME</label>
+                            </div>
+                            <button type="submit" class="btn btn-secondary w-100">REGISTER</button>
+                        </form>
+                        <div class="d-flex justify-content-between mt-3">
+                            <a href="#">TERMS & CONDITIONS</a>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  </div>
+
+  <footer class="bg-dark text-center text-white py-2 mt-5" style="height: 77px;" >
+    <p>&copy;Copyright LhawttaShop 2024</p>
+  </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+
+<script>
+
+    function showLogin() {
+        var loginForm = document.getElementById('loginForm');
+        var registerForm = document.getElementById('registerForm');
+        loginForm.classList.add('show');
+        loginForm.classList.remove('fade');
+        registerForm.classList.remove('show');
+        registerForm.classList.add('fade');
+    }
+
+    function showRegister() {
+        var loginForm = document.getElementById('loginForm');
+        var registerForm = document.getElementById('registerForm');
+        registerForm.classList.add('show');
+        registerForm.classList.remove('fade');
+        loginForm.classList.remove('show');
+        loginForm.classList.add('fade');
+    }
+</script>
+
+</body>
+</html>
